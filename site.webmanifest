@@ -1,0 +1,20 @@
+{
+ "name": "North Olmsted Water Damage Pros",
+ "short_name": "NO Water Damage",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#122740",
+ "theme_color": "#122740",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
